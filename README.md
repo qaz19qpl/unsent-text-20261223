@@ -1,7 +1,8 @@
 # Unsent Text
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad)
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad/qaz19qpl/unsent-text-20261223/rank.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad/qaz19qpl/unsent-text-20261223/reward.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad)
 [![GitHub](https://img.shields.io/badge/GitHub-qaz19qpl-181717?logo=github)](https://github.com/qaz19qpl)
 
 A make.fun entry for "One Sentence: The Text Message You Wish You Had Sent":
